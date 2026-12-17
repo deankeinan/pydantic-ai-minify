@@ -1,0 +1,3 @@
+# Benchmark results and the README's pictures: collapsed in diffs, left out of language stats.
+benchmarks/*/results/*.json linguist-generated=true
+benchmarks/readme_*.svg linguist-generated=true

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 434 160" width="434" height="160">
+<style>
+text { font: 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; fill: #1f2328 }
+.background { fill: #ffffff } .highlight { fill: #b6e3ff }
+@media (prefers-color-scheme: dark) {
+  text { fill: #f0f6fc } .background { fill: #0d1117 } .highlight { fill: #0c4a8f }
+}
+</style>
+<rect class="background" width="100%" height="100%"/>
+<text y="15" textLength="208.8">class Transaction(BaseModel):</text>
+<rect class="highlight" x="238.1" y="23" width="85.4" height="16" rx="3"/>
+<text y="35" textLength="388.8">    a: date = Field(description='posting_date (date)')</text>
+<rect class="highlight" x="230.9" y="43" width="92.6" height="16" rx="3"/>
+<text y="55" textLength="338.4">    b: str = Field(description='merchant_name')</text>
+<text y="75" textLength="151.2">    c: float = Field(</text>
+<rect class="highlight" x="151.7" y="83" width="71.0" height="16" rx="3"/>
+<text y="95" textLength="381.6">        description='amount_usd: Negative for debits'</text>
+<text y="115" textLength="36.0">    )</text>
+<rect class="highlight" x="295.7" y="123" width="121.4" height="16" rx="3"/>
+<text y="135" textLength="432.0">    d: Literal[...] = Field(description='spending_category')</text>
+<rect class="highlight" x="238.1" y="143" width="135.8" height="16" rx="3"/>
+<text y="155" textLength="388.8">    e: bool = Field(description='is_recurring_charge')</text>
+</svg>

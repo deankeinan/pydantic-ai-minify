@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 153 100" width="153" height="100">
+<style>
+text { font: 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre; fill: #1f2328 }
+.background { fill: #ffffff } .highlight { fill: #b6e3ff }
+@media (prefers-color-scheme: dark) {
+  text { fill: #f0f6fc } .background { fill: #0d1117 } .highlight { fill: #0c4a8f }
+}
+</style>
+<rect class="background" width="100%" height="100%"/>
+<rect class="highlight" x="14.9" y="3" width="6.2" height="16" rx="3"/>
+<text y="15" textLength="129.6">{"a":"2026-05-02",</text>
+<rect class="highlight" x="14.9" y="23" width="6.2" height="16" rx="3"/>
+<text y="35" textLength="108.0"> "b":"Spotify",</text>
+<rect class="highlight" x="14.9" y="43" width="6.2" height="16" rx="3"/>
+<text y="55" textLength="86.4"> "c":-57.02,</text>
+<rect class="highlight" x="14.9" y="63" width="6.2" height="16" rx="3"/>
+<text y="75" textLength="151.2"> "d":"subscriptions",</text>
+<rect class="highlight" x="14.9" y="83" width="6.2" height="16" rx="3"/>
+<text y="95" textLength="72.0"> "e":true}</text>
+</svg>
