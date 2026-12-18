@@ -6,14 +6,14 @@ Naively: if you're requesting N>1 cardinality of the same structured output from
 
 Rather than requesting
 
-![The Transaction schema, with the properties posting_date, merchant_name, amount_usd, spending_category and is_recurring_charge.](benchmarks/readme_schema_without.svg)
+![The Transaction schema, with the properties posting_date, merchant_name, amount_usd, spending_category and is_recurring_charge.](https://raw.githubusercontent.com/deankeinan/pydantic-ai-minify/main/benchmarks/readme_schema_without.svg)
 
 </td></tr></table>
 <table align="left"><tr><td>
 
 You can ask for
 
-![The same schema with the properties a to e. The types are the same, and each property name is in the description.](benchmarks/readme_schema_with.svg)
+![The same schema with the properties a to e. The types are the same, and each property name is in the description.](https://raw.githubusercontent.com/deankeinan/pydantic-ai-minify/main/benchmarks/readme_schema_with.svg)
 
 </td></tr></table>
 <br clear="all">
@@ -24,14 +24,14 @@ You can ask for
 
 Without: 38 tokens
 
-![One transaction as JSON, with property names: 38 tokens.](benchmarks/readme_json_without.svg)
+![One transaction as JSON, with property names: 38 tokens.](https://raw.githubusercontent.com/deankeinan/pydantic-ai-minify/main/benchmarks/readme_json_without.svg)
 
 </td></tr></table>
 <table align="left"><tr><td>
 
 With short keys: 29 tokens
 
-![The same transaction with short keys: 29 tokens.](benchmarks/readme_json_with.svg)
+![The same transaction with short keys: 29 tokens.](https://raw.githubusercontent.com/deankeinan/pydantic-ai-minify/main/benchmarks/readme_json_with.svg)
 
 </td></tr></table>
 <br clear="all">
@@ -39,7 +39,7 @@ With short keys: 29 tokens
 ## Evaluation
 - 7 experiments were designed to measure output token reduction and evaluate impact on accuracy.
 - At 350+ pairs of runs (with + without minification), no significant loss of accuracy was measured. 
-- Scenarios and full results can be found in `benchmarks/`. 
+- Scenarios and full results can be found in [`benchmarks/`](https://github.com/deankeinan/pydantic-ai-minify/tree/main/benchmarks). 
 
 | | Output tokens | Accuracy |
 |---|--:|--:|
@@ -51,7 +51,7 @@ With short keys: 29 tokens
 ## Usage
 
 ```sh
-uv add git+https://github.com/deankeinan/pydantic-ai-minify
+uv add pydantic-ai-minify
 
 # or feel free to fork / reimplement!
 ```
